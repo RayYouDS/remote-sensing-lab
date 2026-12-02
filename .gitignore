@@ -1,0 +1,146 @@
+
+# ==========================================
+# Python
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Python environments
+venv/
+.venv/
+env/
+ENV/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==========================================
+# IDE & Editor
+# ==========================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+vscode.ps1
+
+# ==========================================
+# Jupyter Notebook
+# ==========================================
+
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ==========================================
+# Satellite Imagery & Raster Data
+# ==========================================
+
+# GeoTIFF and raster formats
+*.tif
+*.tiff
+*.vrt
+*.img
+*.jp2
+*.ecw
+*.sid
+*.nc
+*.hdf
+*.h5
+*.grib
+*.grb
+
+# Raster auxiliary files
+*.tif.aux.xml
+*.ovr
+*.tfw
+*.wld
+*.aux
+*.msk
+
+# ==========================================
+# Vector Geospatial Data
+# ==========================================
+
+# Shapefiles
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.qix
+*.sbn
+*.sbx
+
+# GeoPackage / GeoJSON / Other
+*.gpkg
+*.geojson
+*.gdb/
+*.fgb
+*.kml
+
+# ==========================================
+# GIS Software
+# ==========================================
+
+# QGIS
+*.qgz~
+*.qgs~
+.qgis/
+
+# ArcGIS
+*.aprx~
+*.lock
+
+# ==========================================
+# Processing Outputs & Temporary Files
+# ==========================================
+
+data/raw/
+data/interim/
+data/processed/
+data/external/
+
+outputs/
+results/
+tmp/
+temp/
+cache/
+.cache/
+
+# ==========================================
+# Logs
+# ==========================================
+
+*.log
+logs/
+
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# OS Generated Files
+# ==========================================
+
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+desktop.ini
+
+# ==========================================
+# Custom Files
+# ==========================================
+

@@ -1,0 +1,49 @@
+{
+  "product": "DEA Land Cover (Landsat)",
+  "classification_level": 3,
+  "classes": {
+    "111": {
+      "name": "Cultivated Terrestrial Vegetation",
+      "abbreviation": "CTV",
+      "color": "#F5DEB3",
+      "description": "Cultivated terrestrial vegetation"
+    },
+    "112": {
+      "name": "(Semi-)Natural Terrestrial Vegetation",
+      "abbreviation": "NTV",
+      "color": "#228B22",
+      "description": "Natural and semi-natural terrestrial vegetation"
+    },
+    "124": {
+      "name": "Natural Aquatic Vegetation",
+      "abbreviation": "NAV",
+      "color": "#00A6A6",
+      "description": "Natural aquatic vegetation"
+    },
+    "215": {
+      "name": "Artificial Surface",
+      "abbreviation": "AS",
+      "color": "#E53935",
+      "description": "Artificial surfaces"
+    },
+    "216": {
+      "name": "Natural Bare Surface",
+      "abbreviation": "NS",
+      "color": "#D2B48C",
+      "description": "Natural bare surfaces"
+    },
+    "220": {
+      "name": "Water",
+      "abbreviation": "W",
+      "color": "#2878B5",
+      "description": "Water bodies"
+    },
+    "255": {
+      "name": "No data",
+      "abbreviation": "NoData",
+      "color": "#000000",
+      "description": "No data pixels",
+      "nodata": true
+    }
+  }
+}
