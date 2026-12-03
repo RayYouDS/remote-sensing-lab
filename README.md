@@ -4,7 +4,11 @@ A collection of reusable Python tools and experimental workflows for remote sens
 
 # Quick Examples
 
-Perth Sentinel-2 Observation Rad Band (Pseudo Color):
+Perth City Expansion Analysis:
+
+<img src="docs/figures/perth_city_expansion.png" alt='Failed Loading Figure' width="500">
+
+Perth Sentinel-2 Observation Red Band (Pseudo Color):
 
 <img src="docs/figures/dea_perth_red_band.png" alt='Failed Loading Figure' width="500">
 
