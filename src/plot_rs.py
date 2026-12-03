@@ -9,7 +9,8 @@ def plot_rs_image(
     figsize=(5, 4),
     show_ticks=False,
     vmin=None,
-    vmax=None
+    vmax=None,
+    extent=None
 ):
     """
     Visualize a single-band or RGB satellite image.
@@ -43,7 +44,8 @@ def plot_rs_image(
             cmap=cmap,
             title=title,
             vmin=vmin,
-            vmax=vmax
+            vmax=vmax,
+            extent=extent
         )
 
     elif image_data.ndim == 3 and image_data.shape[-1] == 3:
@@ -52,6 +54,7 @@ def plot_rs_image(
             ax=ax,
             image_data=image_data,
             title=title,
+            extent=extent
         )
 
     else:
@@ -75,7 +78,8 @@ def render_single_band(
     cmap="gray",
     title=None,
     vmin=None,
-    vmax=None
+    vmax=None,
+    extent=None
 ):
     """Render a single-band raster."""
 
@@ -83,7 +87,8 @@ def render_single_band(
         image_data,
         cmap=cmap,
         vmin=vmin,
-        vmax=vmax
+        vmax=vmax,
+        extent=extent
     )
 
     if title:
@@ -96,10 +101,12 @@ def render_rgb(
     ax,
     image_data,
     title=None,
-    nodata=None
+    nodata=None,
+    extent=None
 ):
     """Render an RGB composite."""
-    im = ax.imshow(image_data)
+    im = ax.imshow(image_data,
+                   extent=extent)
 
     if title:
         ax.set_title(title)

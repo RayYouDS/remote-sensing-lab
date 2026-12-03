@@ -9,7 +9,7 @@ def validate_bbox(
     Validate a geographic bounding box.
 
     Expected format:
-    [min_lon, min_lat, max_lon, max_lat]
+    [min_lon (west), min_lat (south), max_lon (east), max_lat (north)]
 
     Longitude convention:
     [-180, 180]
